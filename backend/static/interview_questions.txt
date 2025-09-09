@@ -1,0 +1,9 @@
+1.  Describe your experience using Flask and Jinja2 in the Zero-Effort Resume Generator project.
+
+2.  Explain your approach to handling unstructured data in the Resume Parser project, leveraging the Ollama Gemma 2B LLM.
+
+3.  Discuss the challenges you faced in developing the real-time feedback mechanism for the AI Interview Platform, and how you addressed them.
+
+4.  Describe the image preprocessing techniques you employed in the Arecanut Classifier project to improve model accuracy.
+
+5.  Compare and contrast the different AI models or techniques you utilized across your projects, highlighting their strengths and weaknesses.

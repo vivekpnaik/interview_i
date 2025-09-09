@@ -1,0 +1,9 @@
+1. Describe your experience developing the AskQ enterprise-level portal, focusing on the challenges you faced during the testing phase.
+
+2. Explain your approach to designing and implementing bots for enterprise applications across different platforms (Desktop, Web, Mainframe).  What were some key technological considerations?
+
+3.  Discuss the machine learning algorithms you used in your plant disease detection project. How did you handle the problem of classifying images with varying lighting conditions and plant growth stages?
+
+4. Detail your experience using React and JavaScript in the development of a customized Jira creation tool. How did this tool improve project management workflows?
+
+5.  How did you incorporate the streaming feature in your entertainment web application? What technologies did you use, and what were the scalability considerations?
